@@ -1,0 +1,14 @@
+# 1. Creează mașina
+mach create "RadarSTM32"
+
+# 2. Încarcă platforma
+machine LoadPlatformDescription @C:/_apps/Renode/platforms/boards/stm32f4_discovery.repl
+
+# 3. Configurează perifericele
+showAnalyzer sysbus.usart2
+
+# 4. Încarcă binarul tău
+sysbus LoadELF @C:/proiecte/radar/binar.elf
+
+# 5. Setează punctul de intrare
+cpu VectorTableOffset 0x08000000

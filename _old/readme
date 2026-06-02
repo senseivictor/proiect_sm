@@ -1,0 +1,11 @@
+https://github.com/STMicroelectronics/STM32CubeG4/tree/master/Drivers/CMSIS/Device/ST
+
+https://github.com/STMicroelectronics/cmsis-device-g4/tree/25664ddc3a7624ae9627ae8c4c672073dc5b2539/Source/Templates/gcc
+
+https://github.com/STMicroelectronics/STM32CubeG4/blob/master/Projects/B-G474E-DPOW1/Templates/STM32CubeIDE/STM32G474RETX_FLASH.ld
+
+https://github.com/amosnier/ecg/blob/master/svd/STM32G4/STM32G474xx.svd
+
+open renode, paste:
+"C:\_apps\Renode\Renode.exe"
+include "E:/OneDrive - Technical University of Moldova/UTM/Anul3/Sem2/SM/Proiect/sim/renode.resc"
